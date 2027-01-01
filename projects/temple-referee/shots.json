@@ -1,0 +1,3342 @@
+{
+  "fps": 30,
+  "width": 720,
+  "height": 960,
+  "cast": {
+    "hero": {
+      "skin": "#f4c89b",
+      "hair": {
+        "style": "beanie",
+        "color": "#d49828"
+      },
+      "scarf": "#f6ecd8",
+      "outfit": {
+        "torso": {
+          "kind": "varsity",
+          "color": "#1c8848",
+          "strip": "#f8f2e4",
+          "trim": "#242830"
+        },
+        "sleeves": {
+          "color": "#1c8848",
+          "length": 0.9,
+          "cuff": "#f4ecd8"
+        },
+        "legs": {
+          "color": "#26344a",
+          "length": 1.0,
+          "shoes": "#f0ece4"
+        }
+      }
+    },
+    "rival": {
+      "skin": "#dfa97e",
+      "hair": {
+        "style": "spikyTop",
+        "color": "#261c16"
+      },
+      "scarf": "#c8241c",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#c87e22",
+          "trim": "#d8a83c"
+        },
+        "sleeves": {
+          "color": "#c87e22",
+          "length": 0.85,
+          "cuff": "#d8a83c"
+        },
+        "legs": {
+          "color": "#38322c",
+          "length": 1.0,
+          "shoes": "#261c16"
+        }
+      }
+    },
+    "guard": {
+      "skin": "#d49a6e",
+      "hair": {
+        "style": "beanie",
+        "color": "#b48232"
+      },
+      "scarf": "#8c2018",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#287664",
+          "trim": "#c89a38"
+        },
+        "sleeves": {
+          "color": "#287664",
+          "length": 0.8
+        },
+        "legs": {
+          "color": "#3c3028",
+          "length": 1.0,
+          "shoes": "#281e18"
+        }
+      }
+    },
+    "elder": {
+      "skin": "#e6b88e",
+      "hair": {
+        "style": "curly",
+        "color": "#ece8e0"
+      },
+      "scarf": "#9c6e38",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#6a4c2e",
+          "trim": "#cca048"
+        },
+        "sleeves": {
+          "color": "#6a4c2e",
+          "length": 0.9,
+          "cuff": "#b48838"
+        },
+        "legs": {
+          "color": "#342d26",
+          "length": 1.0,
+          "shoes": "#241d18"
+        }
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "01_egyptDesert",
+      "frames": 104,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 6,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            },
+            {
+              "clip": "shrugOut",
+              "at": 65
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.2,
+              6.2,
+              17.5
+            ],
+            "target": [
+              0.0,
+              4.4,
+              -2.0
+            ]
+          },
+          {
+            "f": 104,
+            "pos": [
+              -1.2,
+              4.6,
+              11.4
+            ],
+            "target": [
+              0.0,
+              3.5,
+              2.0
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02_egyptDesert",
+      "frames": 96,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 96,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 96,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03_egyptDesert",
+      "frames": 80,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 80,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04_egyptDesert",
+      "frames": 116,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "stare"
+            }
+          ],
+          "blink": false
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 40,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              4.1,
+              8.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ]
+          },
+          {
+            "f": 116,
+            "pos": [
+              0.0,
+              4.1,
+              7.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "alright",
+          "seed": 282
+        }
+      ]
+    },
+    {
+      "id": "05_egyptDesert",
+      "frames": 94,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 94,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 94,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "06_egyptDesert",
+      "frames": 72,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              6
+            ],
+            [
+              7,
+              15
+            ],
+            [
+              16,
+              23
+            ],
+            [
+              24,
+              31
+            ],
+            [
+              32,
+              38
+            ],
+            [
+              39,
+              48
+            ],
+            [
+              49,
+              57
+            ],
+            [
+              58,
+              71
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 72,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07_egyptDesert",
+      "frames": 146,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 146,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 4,
+            "f1": 48,
+            "ampDeg": [
+              1.2,
+              0.9
+            ],
+            "mode": "random"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "shocked",
+          "seed": 285
+        }
+      ]
+    },
+    {
+      "id": "08_egyptDesert",
+      "frames": 112,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 112,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "embers",
+          "area": [
+            -5,
+            -4,
+            5,
+            4
+          ],
+          "count": 42
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 112,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "09_egyptDesert",
+      "frames": 112,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 112,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10_egyptDesert",
+      "frames": 110,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 110,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "alright",
+          "seed": 288
+        }
+      ]
+    },
+    {
+      "id": "11_egyptDesert",
+      "frames": 96,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 96,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 96,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12_egyptDesert",
+      "frames": 89,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "shrugOut",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              7
+            ],
+            [
+              8,
+              15
+            ],
+            [
+              16,
+              24
+            ],
+            [
+              25,
+              32
+            ],
+            [
+              33,
+              40
+            ],
+            [
+              41,
+              49
+            ],
+            [
+              51,
+              60
+            ],
+            [
+              61,
+              67
+            ],
+            [
+              67,
+              74
+            ],
+            [
+              75,
+              87
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 89,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "13_egyptDesert",
+      "frames": 20,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 20,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "14_egyptDesert",
+      "frames": 87,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 87,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.0,
+            0.6,
+            1.8
+          ],
+          "start": 8
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 87,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "15_egyptDesert",
+      "frames": 97,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 97,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "16_egyptDesert",
+      "frames": 99,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DAY_SUN",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            1.2
+          ],
+          "yaw": 14,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "propDrop": {
+            "dropAt": 23,
+            "vx": 2.1,
+            "vz": 3.0,
+            "vy": 5.2,
+            "bounces": 2,
+            "landY": 0.0,
+            "wallZ": 5.6
+          },
+          "clips": [
+            {
+              "clip": "tripFall",
+              "at": 17
+            },
+            {
+              "clip": "panicFlail",
+              "at": 27
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.2,
+            0.2
+          ],
+          "yaw": -42,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "wishShiver",
+              "at": 23
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.6,
+            0.3,
+            3.0
+          ],
+          "start": 41
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.0,
+            0.6,
+            1.8
+          ],
+          "start": 8
+        }
+      ],
+      "camera": {
+        "fov": 49,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              3.8,
+              4.8,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.2,
+              1.6
+            ]
+          },
+          {
+            "f": 99,
+            "pos": [
+              3.0,
+              2.4,
+              9.2
+            ],
+            "target": [
+              1.0,
+              1.2,
+              3.2
+            ],
+            "ease": "easeOutCubic"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 39,
+            "f1": 61,
+            "ampDeg": [
+              1.3,
+              1.0
+            ],
+            "mode": "random"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17_egyptDesert",
+      "frames": 107,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            2.0
+          ],
+          "standY": 0.0,
+          "yaw": 12,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.8,
+            1.6
+          ],
+          "yaw": -45,
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 15
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                -0.8,
+                0,
+                2.0
+              ],
+              "size": [
+                2.6,
+                2.0,
+                2.6
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.4,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.4,
+              3.6,
+              1.8
+            ]
+          },
+          {
+            "f": 107,
+            "pos": [
+              -0.6,
+              5.2,
+              10.4
+            ],
+            "target": [
+              0.2,
+              4.2,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "18_egyptDesert",
+      "frames": 93,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "rival",
+          "pos": [
+            0.8,
+            1.8
+          ],
+          "yaw": -20,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ],
+          "talk": [
+            [
+              0,
+              6
+            ],
+            [
+              6,
+              16
+            ],
+            [
+              17,
+              24
+            ],
+            [
+              25,
+              33
+            ],
+            [
+              34,
+              43
+            ],
+            [
+              44,
+              50
+            ],
+            [
+              51,
+              61
+            ],
+            [
+              62,
+              71
+            ],
+            [
+              72,
+              90
+            ]
+          ]
+        },
+        {
+          "character": "hero",
+          "pos": [
+            -2.2,
+            2.2
+          ],
+          "yaw": 54,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.2,
+              4.1,
+              9.6
+            ],
+            "target": [
+              0.2,
+              3.8,
+              1.8
+            ]
+          },
+          {
+            "f": 93,
+            "pos": [
+              0.6,
+              4.0,
+              8.2
+            ],
+            "target": [
+              0.4,
+              3.9,
+              1.8
+            ],
+            "ease": "easeOutCubic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "19_egyptDesert",
+      "frames": 130,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 130,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20_egyptDesert",
+      "frames": 89,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 89,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 89,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "21_egyptDesert",
+      "frames": 131,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 131,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.85,
+          "spears": 0.45,
+          "mood": "smile",
+          "seed": 299
+        }
+      ]
+    },
+    {
+      "id": "22_egyptDesert",
+      "frames": 204,
+      "set": "egyptDesert",
+      "setParams": {
+        "variant": "temple"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            3.2
+          ],
+          "standY": 2.0,
+          "yaw": 0,
+          "prop": "whistle",
+          "propHand": "R",
+          "propL": "dodgeball",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            -3.4,
+            2.4
+          ],
+          "yaw": 36,
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "glee"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.4,
+            2.4
+          ],
+          "yaw": -36,
+          "prop": "spear",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 8
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "dodgeball",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                0.0,
+                0,
+                3.2
+              ],
+              "size": [
+                2.8,
+                2.0,
+                2.8
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 52,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              5.4,
+              13.5
+            ],
+            "target": [
+              0.0,
+              4.6,
+              2.4
+            ]
+          },
+          {
+            "f": 204,
+            "pos": [
+              0.0,
+              8.6,
+              21.5
+            ],
+            "target": [
+              0.0,
+              5.2,
+              -2.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 34,
+          "area": [
+            -11.5,
+            -5.5,
+            11.5,
+            1.0
+          ],
+          "facing": 0,
+          "cheer": 0.9,
+          "spears": 0.25,
+          "seed": 509
+        }
+      ]
+    }
+  ]
+}
